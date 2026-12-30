@@ -1,14 +1,15 @@
 @font-face {
-    font-family: mottoFont;
-    src: url("../fonts/SCRIPTIN.ttf") format("TrueType");
+    font-family: jinkaiFont;
+    src: url("../fonts/jinkai.woff2") format("woff2");
+    font-display: swap;
+    font-style: normal;
+    font-weight: 400;
 }
 
 @font-face {
     font-family: angelinaFont;
-    src: url("../fonts/angelina.ttf") format("TrueType");
-}
-
-@font-face {
-    font-family: jinkaiFont;
-    src: url("../fonts/jinkai.woff2") format("woff2");
+    src: url("../fonts/angelina.ttf") format("truetype");
+    font-display: swap;
+    font-style: normal;
+    font-weight: 400;
 }
