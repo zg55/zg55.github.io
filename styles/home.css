@@ -162,3 +162,4 @@ a:hover {
     flex-direction: row;
     align-items: center;
 }
+.site-footer { position: fixed; left: 0; right: 0; bottom: 0; width: auto; background: #fff; z-index: 10; }
