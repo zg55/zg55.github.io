@@ -9,12 +9,27 @@
 .note-card h2 a { color: #333; }
 .note-card h2 a:hover { color: #57BF7D; }
 .note-excerpt { color: #666; line-height: 1.7; font-size: 16px; }
-.site-footer { width: 60%; margin: 0 auto; padding: 28px 0 36px; color: #999; font-size: 13px; text-align: center; }
-.site-footer a { color: inherit; }
 @media screen and (max-width: 600px) {
-  .notes-page, .site-footer { width: 80%; }
+  .notes-page { width: 80%; }
   .notes-heading h1 { font-size: 30px; }
   .note-card h2 { font-size: 20px; }
 }
 
-.site-footer { position: fixed; left: 0; right: 0; bottom: 0; width: auto; background: #fff; }
+
+
+body { margin: 0; color: #333; font-family: jinkaiFont; background: #fff; }
+
+.note-body { margin-top: 14px; line-height: 1.8; font-size: 18px; }
+.note-reference { color: #888; font-size: 14px; }
+.note-reference a { color: inherit; }
+
+@media screen and (max-width: 600px) {
+  .notes-page { width: calc(100% - 32px); margin: 12px auto 48px; }
+  .notes-heading { padding: 20px 0 16px; }
+  .notes-heading h1 { font-size: 28px; }
+  .notes-heading p { font-size: 14px; }
+  .note-card { padding: 18px 0; }
+  .note-card time { font-size: 12px; }
+  .note-body { margin-top: 10px; font-size: 16px; line-height: 1.75; overflow-wrap: anywhere; }
+  .note-reference { font-size: 13px; overflow-wrap: anywhere; }
+}

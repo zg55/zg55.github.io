@@ -60,31 +60,8 @@ a {
     text-align: right;
 }
 
-.topbar {
-    display: flex;
-    flex-direction: row;
-    align-items: center;
-    padding-left: 20px;
-    padding-right: 20px;
-    margin-top: 20px;
-    margin-bottom: 40px;
-}
 
-.topbar-mine {
-    font-size: 20px;
-    font-weight: bold;
-    color: #666;
-    flex: 1;
-    font-family: angelinaFont;
-}
 
-.topbar-button {
-    margin-left: 0px;
-    margin-right: 10px;
-    color: #888;
-    font-size: 20px;
-    font-family: angelinaFont;
-}
 
 .slogan {
     font-size: 16px;
@@ -94,14 +71,7 @@ a {
     margin-bottom: 80px;
 }
 
-.topbar-button a {
-    color: #888;
-    text-decoration: none;
-}
 
-.topbar-button a:hover {
-    color: #73BC83;
-}
 
 .post-info {
     display: flex;
@@ -120,13 +90,17 @@ a {
 .category {
     color: #999;
     font-size: 14px;
-    height: 18px;
+    min-height: 16px;
+    height: auto;
     position: relative;
     background: #EFEFEF;
     margin-right: 5px;
     padding-left: 10px;
     padding-right: 10px;
     border-radius: 5px;
+    box-sizing: border-box;
+    line-height: 1.2;
+    white-space: nowrap;
 
     display: flex;
     flex-direction: column;
@@ -154,4 +128,12 @@ a {
     width: 100%;
     justify-content: flex-end;
 }
-.site-footer { position: fixed; left: 0; right: 0; bottom: 0; width: auto; background: #fff; z-index: 10; }
+
+body > .navigatebar { position: absolute; top: 0; left: 50%; transform: translateX(-50%); box-sizing: border-box; }
+
+.content > ul { display: block; }
+
+.content > ul > .post-line { flex-basis: 100%; }
+
+body { display: block; }
+body > .navigatebar { position: relative; top: auto; left: auto; transform: none; z-index: 100; }
