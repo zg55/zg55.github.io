@@ -57,3 +57,18 @@
 .navigatebar-about {
     margin-right: 20px;
 }
+.search-button { display: inline-flex; align-items: center; justify-content: center; margin-left: auto; border: 0; background: transparent; color: #888; cursor: pointer; font: inherit; line-height: 1; padding: 4px 8px; }
+.search-button svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.search-button:hover { color: #73BC83; }
+.search-panel { width: 60%; margin: 0 auto 20px; box-sizing: border-box; }
+.search-form { margin: 0; }
+.search-input { width: 100%; box-sizing: border-box; border: 1px solid #ddd; border-radius: 4px; padding: 10px 12px; font: 16px jinkaiFont; color: #333; }
+.search-results { display: grid; gap: 8px; margin-top: 10px; }
+.search-result { display: grid; gap: 3px; padding: 10px 12px; color: #333; border-bottom: 1px solid #eee; text-decoration: none; }
+.search-result span { color: #777; font-size: 14px; }
+.search-empty { color: #888; font-size: 14px; }
+@media screen and (max-width: 600px) { .search-panel { width: 80%; } .search-input { font-size: 16px; } }
+.rss-button { display: inline-flex; align-items: center; justify-content: center; color: #888; padding: 4px 8px; line-height: 1; }
+.rss-button:hover { color: #73BC83; }
+.rss-button svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.rss-button:focus-visible, .search-button:focus-visible { outline: 2px solid #73BC83; outline-offset: 3px; border-radius: 3px; }

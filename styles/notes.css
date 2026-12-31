@@ -33,3 +33,5 @@ body { margin: 0; color: #333; font-family: jinkaiFont; background: #fff; }
   .note-body { margin-top: 10px; font-size: 16px; line-height: 1.75; overflow-wrap: anywhere; }
   .note-reference { font-size: 13px; overflow-wrap: anywhere; }
 }
+
+.note-card:target { border-left: 3px solid #73BC83; padding-left: 14px; }

@@ -14,22 +14,20 @@
     </head>
     <body>
         <div class="navigatebar">
-    <div class="navigatebar-button navigatebar-mine">
-        <a href="https://zg55.github.io/index.html">Home</a>
-    </div>
-    <div class="navigatebar-button">
-        <a href="https://zg55.github.io/tags.html">Tags</a>
-    </div>
-    <div class="navigatebar-button">
-        <a href="https://zg55.github.io/notes.html">Notes</a>
-    </div>
-    <div class="navigatebar-button">
-        <a href="https://zg55.github.io/feed.xml">Feeds</a>
-    </div>
-    <div class="navigatebar-button navigatebar-about">
-        <a href="https://zg55.github.io/about.html">About</a>
-    </div>
+    <div class="navigatebar-button navigatebar-mine"><a href="https://zg55.github.io/index.html">Home</a></div>
+    <div class="navigatebar-button"><a href="https://zg55.github.io/tags.html">Tags</a></div>
+    <div class="navigatebar-button"><a href="https://zg55.github.io/notes.html">Notes</a></div>
+    <div class="navigatebar-button navigatebar-about"><a href="https://zg55.github.io/about.html">About</a></div>
+    <a class="rss-button" href="https://zg55.github.io/feed.xml" aria-label="RSS feed"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="1.5"></circle><path d="M6 11a7 7 0 0 1 7 7"></path><path d="M6 5a13 13 0 0 1 13 13"></path></svg></a>
+    <button class="search-button" type="button" aria-label="Search" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 5 5"></path></svg></button>
 </div>
+<div class="search-panel" hidden>
+    <form class="search-form">
+        <input class="search-input" type="search" placeholder="Search articles and notes" aria-label="Search articles and notes">
+    </form>
+    <div class="search-results" aria-live="polite"></div>
+</div>
+<script src="https://zg55.github.io/search.js" defer></script>
 
         <div class="tag-box">
     <div id="archives">
